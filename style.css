@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1320px;
+    margin: auto;
+    
+} 
+nav {
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+/* =============== nav START ====================*/
+
+nav .parent {
+    display: flex;
+     justify-content: center;
+}
+nav ul li a{
+    padding: 20px;
+    display: inline-block;
+    color: #222;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+nav ul li a:hover {
+    color: #ef4a23;
+}
+nav .list_parent {
+    position: relative;
+}
+nav .child {
+    position: absolute;
+   box-shadow: 0 2px 2px rgba(0, 0, 0, 0.227);
+   margin-top: 100px;
+    visibility: hidden;
+    opacity: 0;
+}
+nav .list_parent:hover .child {
+    margin-top: 0px;
+    transition: 0.5s;
+     visibility: visible;
+    opacity: 1;
+}
+.m_child{
+    position: absolute;
+   box-shadow: 0 2px 2px rgba(0, 0, 0, 0.227);
+   margin-top: 100px;
+    visibility: hidden;
+    opacity: 0;
+}
+nav .m_child_parent:hover .m_child {
+    margin-top: 0px;
+    transition: 0.5s;
+     visibility: visible;
+    opacity: 1;
+}
+/* =============== nav END ======================*/
